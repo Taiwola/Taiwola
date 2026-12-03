@@ -45,7 +45,7 @@ Backend work on a social platform, including JWT authentication and role-based a
 | Async processing | Redis, BullMQ |
 | APIs & realtime | REST APIs, WebSockets, Socket.IO, Server-Sent Events |
 | Integrations | Paystack, Stripe, Cloudinary, AWS services |
-| Tools | Git, Docker |
+| Tools | Git |
 
 ---
 
